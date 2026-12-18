@@ -5,6 +5,11 @@ If there is no "Upgrading" header for that version, no post-upgrade actions need
 
 ## Upcoming
 ### New Features
+- Add optional timestamped session snapshot history
+([#33](https://github.com/jdholtz/i3-restore/pull/33) by [@ccaprani](https://github.com/ccaprani))
+    - Use `--snapshot-history <count>` with manual or automatic saving to retain recent snapshots,
+    and `--snapshot latest` or `--snapshot <timestamp>` to restore one.
+    - Refer to [Snapshot history](README.md#snapshot-history) for usage details.
 - Add an optional Codex plugin to restore the exact Codex session.
     - Refer to the [Codex plugin configuration](CONFIGURATION.md#codex) for information on how to
     enable this feature.

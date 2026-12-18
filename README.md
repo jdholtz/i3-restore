@@ -16,10 +16,13 @@ welcome to add plugins for more programs!
 - [Automating the Script](#automating-the-script)
     * [Saving](#saving)
     * [Restoring](#restoring)
+    * [Snapshot history](#snapshot-history)
     * [Restoring Programs in Assigned Workspaces](#restoring-programs-in-assigned-workspaces)
 - [Limitations](#limitations)
 - [Similar Software](#similar-software)
     * [i3-resurrect](#i3-resurrect)
+    * [tmux-resurrect](#tmux-resurrect)
+    * [firefox-i3-workspaces](#firefox-i3-workspaces)
 - [Troubleshooting](#troubleshooting)
 - [Contributing](#contributing)
 
