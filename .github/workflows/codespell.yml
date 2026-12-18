@@ -32,4 +32,4 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v7
       - name: codespell
-        uses: codespell-project/actions-codespell@v2
+        uses: codespell-project/actions-codespell@v2.4.3
