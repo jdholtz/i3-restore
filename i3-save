@@ -184,12 +184,13 @@ finalize_snapshot() {
     mv "$I3_RESTORE_SAVE_PATH" "$I3_RESTORE_SNAPSHOT_FINAL_PATH"
     log "Saved snapshot: $I3_RESTORE_SNAPSHOT_FINAL_PATH"
 
-    local snapshots_to_delete
-    snapshots_to_delete="$(find "$(dirname "$I3_RESTORE_SNAPSHOT_FINAL_PATH")" -mindepth 1 -maxdepth 1 \
+    local snapshot_root snapshots_to_delete snapshot
+    snapshot_root="$(dirname "$I3_RESTORE_SNAPSHOT_FINAL_PATH")"
+    snapshots_to_delete="$(find "$snapshot_root" -mindepth 1 -maxdepth 1 \
         -type d ! -name '.*' -printf '%f\n' | sort -r | tail -n +$((I3_RESTORE_SNAPSHOT_HISTORY + 1)))"
     if [[ -n $snapshots_to_delete ]]; then
         while IFS= read -r snapshot; do
-            rm --recursive -- "$(dirname "$I3_RESTORE_SNAPSHOT_FINAL_PATH")/$snapshot"
+            rm --recursive -- "${snapshot_root:?}/${snapshot:?}"
         done <<<"$snapshots_to_delete"
     fi
 }
