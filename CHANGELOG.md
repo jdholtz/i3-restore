@@ -3,7 +3,7 @@ When upgrading to a new version, make sure to follow the directions under the "U
 If there is no "Upgrading" header for that version, no post-upgrade actions need to be performed.
 
 
-## Upcoming
+## 5.2 (2026-12-18)
 ### New Features
 - Add optional timestamped session snapshot history
 ([#33](https://github.com/jdholtz/i3-restore/pull/33) by [@ccaprani](https://github.com/ccaprani))
